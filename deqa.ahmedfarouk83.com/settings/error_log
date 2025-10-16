@@ -1,0 +1,7 @@
+[04-Oct-2025 10:19:51 UTC] PHP Warning:  require_once(/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/config/connect.php): Failed to open stream: No such file or directory in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/index.php on line 3
+[04-Oct-2025 10:19:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/config/connect.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/index.php on line 3
+[04-Oct-2025 10:41:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/index.php on line 32
+[04-Oct-2025 10:42:14 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/settings/index.php on line 32

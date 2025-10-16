@@ -1,0 +1,10 @@
+[26-Sep-2025 11:53:08 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php:42
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php(42): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php on line 42
+[30-Sep-2025 04:57:52 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php:42
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php(42): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/expenses/add.php on line 42

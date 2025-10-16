@@ -1,0 +1,9 @@
+[25-Sep-2025 13:16:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/vendors/add.php on line 23
+[25-Sep-2025 13:18:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/vendors/add.php on line 47
+[25-Sep-2025 13:51:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/vendors/add.php on line 47
+[26-Sep-2025 15:18:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'ahmedfarouk83_deqa'@'localhost' (using password: YES) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/config/connect.php:30
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/vendors/list.php(3): require_once()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/config/connect.php on line 30
+[29-Sep-2025 12:51:32 UTC] PHP Warning:  Undefined variable $search_term in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/vendors/list.php on line 31

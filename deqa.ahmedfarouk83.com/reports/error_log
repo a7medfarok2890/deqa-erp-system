@@ -1,0 +1,115 @@
+[20-Sep-2025 15:58:27 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:06:54 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:22:06 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:22:30 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:24:07 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:26:16 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.amount' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[20-Sep-2025 16:39:25 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ii.price' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php(8): mysqli->prepare('\r\n  SELECT COAL...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/income.php on line 8
+[26-Sep-2025 15:54:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.v_gl_trial_balance' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php(8): PDO->query('\r\n    SELECT co...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php on line 8
+[26-Sep-2025 15:56:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.v_gl_trial_balance' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php(8): PDO->query('\r\n    SELECT co...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php on line 8
+[26-Sep-2025 15:56:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.v_gl_trial_balance' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php(8): PDO->query('\r\n    SELECT co...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php on line 8
+[26-Sep-2025 15:56:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.v_gl_trial_balance' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php:8
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php(8): PDO->query('\r\n    SELECT co...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/trial_balance.php on line 8
+[29-Sep-2025 08:08:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:08:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:08:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:08:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 08:10:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 10:50:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 10:50:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 10:57:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47
+[29-Sep-2025 10:57:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function render_job_table() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/reports/workshop_report.php on line 47

@@ -1,0 +1,6 @@
+[27-Sep-2025 12:23:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php:18
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php(18): PDOStatement->execute(Array)
+#1 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/auth/login.php(20): attempt_login(Object(PDO), 'admin', '2890')
+#2 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php on line 18

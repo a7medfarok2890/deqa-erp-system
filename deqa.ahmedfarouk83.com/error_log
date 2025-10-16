@@ -1,0 +1,17 @@
+[28-Sep-2025 04:43:36 UTC] PHP Parse error:  Unmatched ')' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 4
+[29-Sep-2025 08:04:14 UTC] PHP Warning:  Undefined variable $delivered_jobs in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 52
+[29-Sep-2025 08:04:14 UTC] PHP Warning:  Undefined variable $comeback_jobs in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 55
+[29-Sep-2025 08:06:19 UTC] PHP Warning:  Undefined variable $delivered_jobs in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 52
+[29-Sep-2025 08:06:19 UTC] PHP Warning:  Undefined variable $comeback_jobs in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 55
+[29-Sep-2025 08:26:41 UTC] PHP Warning:  Undefined variable $header_file in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6
+[29-Sep-2025 08:26:41 UTC] PHP Warning:  require_once(/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates): Failed to open stream: No such file or directory in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6
+[29-Sep-2025 08:26:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6
+[29-Sep-2025 08:26:48 UTC] PHP Warning:  Undefined variable $header_file in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6
+[29-Sep-2025 08:26:48 UTC] PHP Warning:  require_once(/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates): Failed to open stream: No such file or directory in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6
+[29-Sep-2025 08:26:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/supervisor_dashboard.php on line 6

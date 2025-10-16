@@ -1,0 +1,15 @@
+[26-Sep-2025 11:42:11 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php:40
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php on line 40
+[26-Sep-2025 15:27:51 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php:40
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php on line 40
+[27-Sep-2025 16:13:51 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php:40
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php(40): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/receipts/add.php on line 40

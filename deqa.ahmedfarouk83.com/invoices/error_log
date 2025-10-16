@@ -1,0 +1,91 @@
+[25-Sep-2025 20:38:17 UTC] PHP Fatal error:  Uncaught PDOException: There is no active transaction in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php:66
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php(66): PDO->rollBack()
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 66
+[26-Sep-2025 11:46:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 28
+[26-Sep-2025 12:29:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 28
+[26-Sep-2025 12:29:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 28
+[29-Sep-2025 19:32:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function has_permission() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/list.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/list.php on line 7
+[29-Sep-2025 19:37:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function has_permission() in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/list.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/list.php on line 7
+[30-Sep-2025 05:29:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 52
+[04-Oct-2025 13:12:56 UTC] PHP Warning:  Undefined array key "invoice_footer" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 96
+[04-Oct-2025 13:15:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'r.account_id' in 'on clause' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php:14
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php(14): PDO->prepare('SELECT r.*, c.n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 14
+[04-Oct-2025 13:16:11 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 149
+[04-Oct-2025 13:16:11 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 150
+[04-Oct-2025 13:16:11 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 151
+[04-Oct-2025 13:16:11 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 151
+[04-Oct-2025 13:16:11 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 163
+[04-Oct-2025 13:17:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'r.account_id' in 'on clause' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php:14
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php(14): PDO->prepare('SELECT r.*, c.n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 14
+[04-Oct-2025 13:17:52 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 149
+[04-Oct-2025 13:17:52 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 150
+[04-Oct-2025 13:17:52 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 151
+[04-Oct-2025 13:17:52 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 151
+[04-Oct-2025 13:17:52 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 163
+[04-Oct-2025 13:19:06 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 190
+[04-Oct-2025 13:19:06 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 191
+[04-Oct-2025 13:19:06 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 192
+[04-Oct-2025 13:19:06 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 192
+[04-Oct-2025 13:19:06 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 205
+[05-Oct-2025 06:13:40 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 190
+[05-Oct-2025 06:13:40 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 191
+[05-Oct-2025 06:13:40 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 192
+[05-Oct-2025 06:13:40 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 192
+[05-Oct-2025 06:13:40 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 205
+[05-Oct-2025 06:52:51 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 158
+[05-Oct-2025 06:52:51 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 159
+[05-Oct-2025 06:52:51 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 06:52:51 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 06:52:51 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 173
+[05-Oct-2025 06:54:19 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 158
+[05-Oct-2025 06:54:19 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 159
+[05-Oct-2025 06:54:19 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 06:54:19 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 06:54:19 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 173
+[05-Oct-2025 08:02:22 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 158
+[05-Oct-2025 08:02:22 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 159
+[05-Oct-2025 08:02:22 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 08:02:22 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 160
+[05-Oct-2025 08:02:22 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 173
+[05-Oct-2025 08:52:37 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 102
+[05-Oct-2025 08:52:37 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 103
+[05-Oct-2025 08:52:37 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 104
+[05-Oct-2025 08:52:37 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 104
+[05-Oct-2025 08:52:37 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 112
+[05-Oct-2025 08:53:06 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 102
+[05-Oct-2025 08:53:06 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 103
+[05-Oct-2025 08:53:06 UTC] PHP Warning:  Undefined array key "quantity" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 104
+[05-Oct-2025 08:53:06 UTC] PHP Warning:  Undefined array key "price" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 104
+[05-Oct-2025 08:53:06 UTC] PHP Warning:  Undefined array key "vat_percentage" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/print.php on line 112
+[05-Oct-2025 10:44:30 UTC] PHP Warning:  Undefined variable $_SESSION in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 5
+[05-Oct-2025 10:44:30 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php on line 3
+[05-Oct-2025 10:44:30 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php on line 3
+[05-Oct-2025 10:44:46 UTC] PHP Warning:  Undefined variable $_SESSION in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 5
+[05-Oct-2025 10:44:46 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php on line 3
+[05-Oct-2025 10:44:46 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php on line 3
+[05-Oct-2025 10:44:58 UTC] PHP Warning:  Undefined variable $_SESSION in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 5
+[05-Oct-2025 10:44:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php on line 3
+[05-Oct-2025 10:44:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php on line 3
+[05-Oct-2025 10:45:05 UTC] PHP Warning:  Undefined variable $_SESSION in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 5
+[05-Oct-2025 10:45:05 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/lib/auth.php on line 3
+[05-Oct-2025 10:45:05 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php on line 3
+[05-Oct-2025 12:39:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 86
+[05-Oct-2025 12:39:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 86
+[05-Oct-2025 12:39:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 86
+[05-Oct-2025 12:41:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 86
+[05-Oct-2025 12:46:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 91
+[05-Oct-2025 12:48:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/invoices/add_new.php on line 91

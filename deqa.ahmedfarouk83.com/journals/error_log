@@ -1,0 +1,62 @@
+[20-Sep-2025 18:08:26 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'je.source' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:18
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(18): mysqli->prepare('SELECT je.id, j...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 18
+[20-Sep-2025 18:09:09 Asia/Dubai] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'je.source' in 'field list' in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:18
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(18): mysqli->prepare('SELECT je.id, j...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 18
+[26-Sep-2025 16:19:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/add.php on line 46
+[29-Sep-2025 11:29:55 UTC] PHP Warning:  Undefined variable $conn in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 18
+[29-Sep-2025 11:29:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 18
+[29-Sep-2025 11:31:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:25
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(25): PDO->prepare('\r\n    SELECT \r\n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 25
+[29-Sep-2025 11:31:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:25
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(25): PDO->prepare('\r\n    SELECT \r\n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 25
+[29-Sep-2025 11:32:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:25
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(25): PDO->prepare('\r\n    SELECT \r\n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 25
+[29-Sep-2025 11:32:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:25
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(25): PDO->prepare('\r\n    SELECT \r\n...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 25
+[29-Sep-2025 11:33:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:30
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(30): PDO->prepare('\r\n    SELECT je...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 30
+[29-Sep-2025 11:35:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:30
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(30): PDO->prepare('\r\n    SELECT je...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 30
+[29-Sep-2025 11:36:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:30
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(30): PDO->prepare('\r\n    SELECT je...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 30
+[29-Sep-2025 11:36:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ahmedfarouk83_deqa.journal_details' doesn't exist in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php:30
+Stack trace:
+#0 /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php(30): PDO->prepare('\r\n    SELECT je...')
+#1 {main}
+  thrown in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/list.php on line 30
+[29-Sep-2025 11:53:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/add.php on line 46
+[29-Sep-2025 11:58:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/edit.php on line 75
+[29-Sep-2025 12:00:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/edit.php on line 75
+[29-Sep-2025 12:03:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:9) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/edit.php on line 80
+[29-Sep-2025 12:05:28 UTC] PHP Warning:  Undefined array key "entry_id" in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/edit.php on line 11
+[15-Oct-2025 13:42:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/templates/header.php:5) in /home/ahmedfarouk83/public_html/deqa.ahmedfarouk83.com/journals/add.php on line 46
